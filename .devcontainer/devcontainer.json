@@ -1,0 +1,9 @@
+{
+  "name": " Basic Dev Environement",
+  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "features": {
+    "ghcr.io/devcontainer-community/devcontainer-features/dotenv.org:1": {}
+    
+  }
+  
+}
